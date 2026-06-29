@@ -73,9 +73,14 @@ function playGame(){
     } else if (result.includes("You Lose!")) {
       computerScore++;
     }
-  }
 
-  console.log(`Final Score - You: ${humanScore}, Computer: ${computerScore}`);
+    
+  }
+  if(humanScore>computerScore){
+        console.log(`You Win! Final Score - You: ${humanScore}, Computer: ${computerScore}`)
+    }else {
+        console.log(`You Lose! Final Score - You: ${humanScore}, Computer: ${computerScore}`)
+    }
 }
 
 playGame()
